@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076762434296",
+    "project_id": "leitura-ufra",
+    "storage_bucket": "leitura-ufra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076762434296:android:1338e75084d8c1b4c0390d",
+        "android_client_info": {
+          "package_name": "br.edu.ufra.leituraufra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW9mTMmw9QPLkei8UXfzA6YqCexKtNTps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
